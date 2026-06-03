@@ -10,6 +10,7 @@ namespace proyecto_fundametos_de_programacion
     {
         static void Main(string[] args)
         {
+            Funciones.CargarArchivo();
             int opcion;
 
             do

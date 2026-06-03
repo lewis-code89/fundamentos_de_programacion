@@ -1,0 +1,50 @@
+1;Eugeo;59.346;Pago parcial;30;29.346;True
+2;Luis Rojas;35.5;Pago parcial;20;15.5;False
+3;María Gómez;62;Pendiente;0;62;True
+4;Carlos Vargas;38;Pagado;38;0;False
+5;Pedro Castillo;52.5;Pagado;52.5;0;False
+6;Sofía Mendoza;48;Pago parcial;30;18;False
+7;Jorge Ramírez;41;Pendiente;0;41;True
+8;Lucía Paredes;67;Pagado;67;0;False
+9;Miguel Flores;45;Pago parcial;25;20;False
+10;Valeria Ruiz;54;Pagado;54;0;False
+11;Andrés Silva;35;Pendiente;0;35;False
+12;Camila Díaz;48;Pagado;48;0;False
+13;Fernando López;52;Pago parcial;40;12;False
+14;Paula Castro;73;Pagado;73;0;True
+15;Ricardo Salas;58;Pendiente;0;58;False
+16;Daniela Vega;46.5;Pagado;46.5;0;False
+17;Hugo Medina;43;Pago parcial;15;28;False
+18;Patricia León;64;Pagado;64;0;False
+19;Kevin Torres;37;Pendiente;0;37;False
+20;Rosa Herrera;55;Pagado;55;0;True
+21;José Navarro;44;Pago parcial;20;24;False
+22;Mónica Sánchez;81;Pagado;81;0;False
+23;David Ríos;43;Pendiente;0;43;False
+24;Gabriela Peña;49;Pagado;49;0;False
+25;Eduardo Luna;51;Pago parcial;35;16;True
+26;Claudia Campos;60;Pagado;60;0;False
+27;Javier Ortiz;72;Pendiente;0;72;True
+28;Silvia Romero;44.5;Pagado;44.5;0;False
+29;Diego Fuentes;40;Pago parcial;18;22;False
+30;Natalia Cruz;57;Pagado;57;0;False
+31;Mario Aguilar;39;Pendiente;0;39;False
+32;Karina Chávez;63;Pagado;63;0;True
+33;Sergio Molina;42;Pago parcial;28;14;False
+34;Andrea Espinoza;50;Pagado;50;0;False
+35;Raúl Guerrero;66;Pendiente;0;66;False
+36;Verónica Soto;47.5;Pagado;47.5;0;False
+37;Alberto Navarro;50;Pago parcial;32;18;False
+38;Carmen Rojas;59;Pagado;59;0;True
+39;Julio Mendoza;53;Pendiente;0;53;False
+40;Flor García;69;Pagado;69;0;False
+41;Renato Pacheco;43;Pago parcial;22;21;False
+42;Elsa Torres;42;Pagado;42;0;False
+43;Cristian Silva;48;Pendiente;0;48;True
+44;Noelia Vargas;61;Pagado;61;0;False
+45;Martín Flores;55;Pago parcial;30;25;False
+46;Paola Herrera;56;Pagado;56;0;False
+47;Gustavo Díaz;34;Pendiente;0;34;False
+48;Fiorella Castro;74;Pagado;74;0;True
+49;Bruno Salas;43;Pago parcial;26;17;False
+50;Elena Ruiz;68;Pagado;68;0;False
